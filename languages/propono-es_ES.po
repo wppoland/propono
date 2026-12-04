@@ -2,9 +2,10 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Plogins Bump - Checkout Order Bump for WooCommerce 0.1.0\n"
+"Project-Id-Version: Plogins Bump - Checkout Order Bump for WooCommerce "
+"0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/propono\n"
-"POT-Creation-Date: 2026-09-09T14:37:49+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:28+00:00\n"
 "PO-Revision-Date: 2026-07-07 00:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Spanish <es@li.org>\n"
@@ -62,8 +63,8 @@ msgstr "Ajustes"
 
 #: src/Admin/Settings.php:94
 msgid ""
-"Show a one-click order-bump offer above the payment methods on the checkout."
-" Ticking it adds the product to the order and recalculates the total before "
+"Show a one-click order-bump offer above the payment methods on the checkout. "
+"Ticking it adds the product to the order and recalculates the total before "
 "payment."
 msgstr ""
 "Muestra una oferta de order bump con un clic encima de los métodos de pago "
@@ -98,8 +99,8 @@ msgstr ""
 
 #: src/Admin/Settings.php:119
 msgid ""
-"The saved product has no price or is out of stock, so the offer stays hidden"
-" on the checkout. Give it a price and stock, or pick another product."
+"The saved product has no price or is out of stock, so the offer stays hidden "
+"on the checkout. Give it a price and stock, or pick another product."
 msgstr ""
 "El producto guardado no tiene precio o está agotado, así que la oferta "
 "permanece oculta en el checkout. Asígnale un precio y stock, o elige otro "
@@ -153,6 +154,12 @@ msgstr "Producto #%d"
 msgid "%s (not available on the checkout)"
 msgstr "%s (no disponible en el checkout)"
 
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:325
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
+
 #~ msgid "Plogins Bump - Checkout Order Bump for WooCommerce"
 #~ msgstr "Plogins Bump - order bump en el checkout para WooCommerce"
 
@@ -166,8 +173,8 @@ msgstr "%s (no disponible en el checkout)"
 #~ msgstr "Bump"
 
 #~ msgid ""
-#~ "A simple, purchasable product offered as the bump. Pick something cheap and "
-#~ "complementary."
+#~ "A simple, purchasable product offered as the bump. Pick something cheap "
+#~ "and complementary."
 #~ msgstr ""
 #~ "Un producto simple y comprable ofrecido como bump. Elige algo económico y "
 #~ "complementario."
