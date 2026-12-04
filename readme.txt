@@ -40,6 +40,12 @@ The full source lives at [github.com/wppoland/propono](https://github.com/wppola
 
 Propono is fully translatable and ships the `propono.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Propono stores its settings in your WordPress database and marks the bump product in the shopper's WooCommerce cart; it sets no cookies of its own and sends no data off-site.
+
+Full details: [plogins.com/propono/privacy/](https://plogins.com/propono/privacy/)
+
 == Changelog ==
 
 = 1.1.3 =

@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-09T14:37:49+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:45:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: propono\n"
@@ -127,4 +127,10 @@ msgstr ""
 #: src/Admin/Settings.php:198
 #, php-format
 msgid "%s (not available on the checkout)"
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:325
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
