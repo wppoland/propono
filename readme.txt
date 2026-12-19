@@ -24,6 +24,8 @@ The bump line is tagged privately so it is never confused with a copy the shoppe
 
 The full source lives at [github.com/wppoland/propono](https://github.com/wppoland/propono).
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Installation ==
 
 1. Upload to `/wp-content/plugins/propono`, or install via Plugins > Add New.
